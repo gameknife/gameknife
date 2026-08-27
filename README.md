@@ -22,7 +22,7 @@ I craft real-time renderers, modular engine systems, and visual art with code.
 ## Taste
 
 **Games**  
-Minecraft · Dark Souls · Armored Core · Shadow of the Colossus · Titanfall 2 · Vagrant Story
+Metal Gear Solid Series · Minecraft · Elden Ring · Shadow of the Colossus · The Last of Us · Civilization Series
 
 **Art**  
 Classical Oil Painting · Pixel Art · Pencil Sketching
